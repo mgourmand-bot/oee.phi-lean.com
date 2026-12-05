@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEE loss calculator: what does one minute of downtime cost you? | Phi-Lean × Factbird</title>
+<meta name="description" content="Free calculator: turn a line’s OEE losses into euros (cost of one minute of downtime, value of one OEE point). Then measure them for real with Factbird, distributed in France by Phi-Lean.">
+<link rel="canonical" href="https://oee.phi-lean.com/en/">
+<link rel="alternate" hreflang="fr" href="https://oee.phi-lean.com/">
+<link rel="alternate" hreflang="en" href="https://oee.phi-lean.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://oee.phi-lean.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OEE loss calculator: what does one minute of downtime cost you? | Phi-Lean × Factbird">
+<meta property="og:description" content="Free calculator: turn a line’s OEE losses into euros (cost of one minute of downtime, value of one OEE point). Then measure them for real with Factbird, distributed in France by Phi-Lean.">
+<meta property="og:url" content="https://oee.phi-lean.com/en/">
+<meta property="og:image" content="https://oee.phi-lean.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#215F9A">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="../assets/img/phi-lean-logo.png" alt="Phi-Lean" width="605" height="285"><span class="brand-tag">Authorised Factbird® distributor for France</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Navigation">
+      <a href="index.html#calculator">Calculator</a> <a href="factbird.html">Factbird</a> <a href="index.html#pilot">6-week pilot</a> <a href="#contact">Contact</a>
+      <div class="lang" role="group" aria-label="Langue / Language"><a href="../index.html" hreflang="fr" lang="fr" title="Version française">FR</a><span>EN</span></div>
+      <a class="btn btn-primary" href="index.html#pilot">Request a pilot</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">OEE loss calculator</div>
+      <div class="stripe" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h1>What does one minute of downtime cost you?</h1>
+      <p class="lead">In two minutes, turn a production line’s numbers into euros: the cost of one minute of downtime, the value of one OEE point and the gain within reach. Free, no sign-up: the calculation runs in your browser.</p>
+      <div class="btn-row"><a class="btn btn-primary" href="#calculator">Start the calculation</a><a class="btn btn-ghost" href="factbird.html">Discover Factbird</a></div>
+      <div class="badges"><span class="badge"><i></i>No data collected</span><span class="badge"><i></i>Lean method, in euros</span><span class="badge"><i></i>PDF report in one click</span></div>
+    </div>
+    <div class="hero-card">
+      <img src="../assets/img/factbird-duo.jpg" alt="Factbird DUO device" width="1200" height="900" loading="eager">
+      <p class="caption">Factbird® DUO: the device that replaces your estimates with automatic measurement, installed without stopping the line.</p>
+    </div>
+  </div>
+</section>
+<section class="section-alt" id="calculator">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Step 1 · Estimate</div><h2>Calculate what your losses cost</h2>
+<p class="lead">The default values describe a typical packing line. Replace them with yours: the results, just below, update as you type.</p></div>
+    <div class="calc-grid">
+      <form class="card calc-form" id="calc-form" novalidate aria-label="OEE calculator"><fieldset><legend><span class="step">1</span>Your line and its planned time</legend><div class="fields"><div class="field">
+  <label for="shifts">Shifts per day</label>
+  <div class="input-unit"><input id="shifts" name="shifts" type="number" inputmode="decimal" value="2" min="1" max="4" step="1" required><span class="unit">shifts</span></div>
+  
+</div><div class="field">
+  <label for="shiftHours">Shift length</label>
+  <div class="input-unit"><input id="shiftHours" name="shiftHours" type="number" inputmode="decimal" value="8" min="1" max="24" step="any" required><span class="unit">h</span></div>
+  
+</div><div class="field">
+  <label for="days">Production days per year</label>
+  <div class="input-unit"><input id="days" name="days" type="number" inputmode="decimal" value="220" min="1" max="366" step="1" required><span class="unit">days</span></div>
+  
+</div><div class="field">
+  <label for="plannedStops">Planned stops per shift</label>
+  <div class="input-unit"><input id="plannedStops" name="plannedStops" type="number" inputmode="decimal" value="40" min="0" step="any" required aria-describedby="plannedStops-help"><span class="unit">min</span></div>
+  <span class="help" id="plannedStops-help">Breaks, meetings, planned cleaning</span>
+</div></div></fieldset><fieldset><legend><span class="step">2</span>What happens on a typical shift</legend><div class="fields"><div class="field">
+  <label for="breakdowns">Breakdowns and unplanned stops</label>
+  <div class="input-unit"><input id="breakdowns" name="breakdowns" type="number" inputmode="decimal" value="35" min="0" step="any" required><span class="unit">min/shift</span></div>
+  
+</div><div class="field">
+  <label for="changeovers">Changeovers and adjustments</label>
+  <div class="input-unit"><input id="changeovers" name="changeovers" type="number" inputmode="decimal" value="30" min="0" step="any" required><span class="unit">min/shift</span></div>
+  
+</div><div class="field">
+  <label for="rate">Ideal rate</label>
+  <div class="input-unit"><input id="rate" name="rate" type="number" inputmode="decimal" value="1200" min="0" step="any" required aria-describedby="rate-help"><span class="unit">units/h</span></div>
+  <span class="help" id="rate-help">Maximum design or validated speed</span>
+</div><div class="field">
+  <label for="output">Total output per shift</label>
+  <div class="input-unit"><input id="output" name="output" type="number" inputmode="decimal" value="5600" min="0" step="any" required aria-describedby="output-help"><span class="unit">units</span></div>
+  <span class="help" id="output-help">Good and bad</span>
+</div><div class="field">
+  <label for="scrap">Scrap and rework</label>
+  <div class="input-unit"><input id="scrap" name="scrap" type="number" inputmode="decimal" value="2.5" min="0" max="99" step="any" required><span class="unit">%</span></div>
+  
+</div></div></fieldset><fieldset><legend><span class="step">3</span>What one unit is worth</legend><div class="fields"><div class="field">
+  <label for="price">Average selling price</label>
+  <div class="input-unit"><input id="price" name="price" type="number" inputmode="decimal" value="2.40" min="0" step="any" required><span class="unit">€/unit</span></div>
+  
+</div><div class="field">
+  <label for="margin">Contribution margin</label>
+  <div class="input-unit"><input id="margin" name="margin" type="number" inputmode="decimal" value="30" min="0" max="100" step="any" required aria-describedby="margin-help"><span class="unit">%</span></div>
+  <span class="help" id="margin-help">Price minus materials, energy, variable costs</span>
+</div><div class="field">
+  <label for="lineCost">Hourly line cost</label>
+  <div class="input-unit"><input id="lineCost" name="lineCost" type="number" inputmode="decimal" value="160" min="0" step="any" required aria-describedby="lineCost-help"><span class="unit">€/h</span></div>
+  <span class="help" id="lineCost-help">Full crew, all-in</span>
+</div><div class="field">
+  <label for="material">Material cost of a scrapped unit</label>
+  <div class="input-unit"><input id="material" name="material" type="number" inputmode="decimal" value="0.90" min="0" step="any" required><span class="unit">€/unit</span></div>
+  
+</div></div></fieldset><fieldset><legend><span class="step">4</span>Two honest questions</legend><div class="question" role="radiogroup" aria-labelledby="sellMore-q"><p id="sellMore-q">Could you sell more if the line produced more?</p><div class="seg"><input type="radio" id="sellMore-yes" name="sellMore" value="yes" checked><label for="sellMore-yes">Yes</label><input type="radio" id="sellMore-no" name="sellMore" value="no"><label for="sellMore-no">No</label></div></div><div class="question" role="radiogroup" aria-labelledby="bottleneck-q"><p id="bottleneck-q">Is this line your bottleneck?</p><div class="seg"><input type="radio" id="bottleneck-yes" name="bottleneck" value="yes" checked><label for="bottleneck-yes">Yes</label><input type="radio" id="bottleneck-no" name="bottleneck" value="no"><label for="bottleneck-no">No</label><input type="radio" id="bottleneck-unsure" name="bottleneck" value="unsure"><label for="bottleneck-unsure">Not sure</label></div></div><div class="field full">
+  <label for="declared">What OEE do you think this line achieves?</label>
+  <div class="input-unit"><input id="declared" name="declared" type="number" inputmode="decimal" value="" min="0" max="100" step="any" placeholder="optional"><span class="unit">%</span></div>
+  
+</div></fieldset><div class="form-summary" aria-hidden="true"><span><em>Calculated OEE</em><strong id="sumOee">–</strong></span><span><em>Minute of downtime</em><strong id="sumMinute">–</strong></span><span><em>OEE point per year</em><strong id="sumPoint">–</strong></span><a class="btn btn-primary" href="#results">See the detailed results &#8595;</a></div></form>
+      <div class="card results" id="results" aria-live="polite">
+  <div class="print-only print-head"><img src="../assets/img/phi-lean-logo.png" alt="Phi-Lean"><div><strong>OEE report – Phi-Lean</strong><br><span id="printDate" class="small muted"></span></div></div>
+  <div class="res-title"><h3>Your results</h3><span class="small muted">Annual estimate, based on your inputs</span></div>
+  <div class="print-only" id="printInputs"></div>
+  <div id="messages"></div>
+  <div class="res-body">
+    <div class="kpis">
+      <div class="kpi blue"><span class="v" id="kpiOee">–</span><span class="l">Calculated OEE</span></div>
+      <div class="kpi coral"><span class="v" id="kpiMinute">–</span><span class="l">Cost of one minute of downtime</span></div>
+      <div class="kpi sun"><span class="v" id="kpiPoint">–</span><span class="l">Value of one OEE point, per year</span></div>
+      <div class="kpi turq"><span class="v" id="kpiGain">–</span><span class="l" id="kpiGainLabel">Annual gain</span></div>
+    </div>
+    <div class="slider no-print-input">
+      <div class="slider-head"><label for="gain">Improvement target</label><output id="gainOut" for="gain">+5</output></div>
+      <input type="range" id="gain" name="gain" form="calc-form" min="1" max="20" step="1" value="5">
+      <div class="help">For reference, Factbird reports an average gain of 9 OEE points over its customers’ first 90 days.</div>
+    </div>
+    <div class="res-grid">
+    <div class="res-col">
+    <p class="note" id="modeNote"></p>
+    <p class="gap" id="gap" hidden></p>
+    <div class="block"><h4>Availability × Performance × Quality</h4>
+      <div class="apq">
+        <div class="apq-row"><span>Availability</span><div class="apq-track"><div class="apq-fill" id="barA"></div></div><strong id="valA">–</strong></div>
+        <div class="apq-row"><span>Performance</span><div class="apq-track"><div class="apq-fill" id="barP"></div></div><strong id="valP">–</strong></div>
+        <div class="apq-row"><span>Quality</span><div class="apq-track"><div class="apq-fill" id="barQ"></div></div><strong id="valQ">–</strong></div>
+      </div>
+    </div>
+    </div>
+    <div class="res-col"><div class="block first"><h4>Where your hours go</h4><svg class="chart" id="waterfall" role="img" aria-label="Loss waterfall in hours per year: planned time, losses by type, valuable time" viewBox="0 0 600 290"></svg></div></div>
+    <div class="res-col"><div class="block"><h4>What each loss costs, per year</h4><div id="lossBars"></div></div></div>
+    <div class="res-col"><div class="block"><h4>Financial view: where the loss hits your P&L</h4><table class="pnl"><tbody id="pnl"></tbody></table></div>
+    <div class="block"><h4>The hidden factory</h4><p class="hidden-factory" id="hidden"></p></div></div>
+    </div>
+    <details class="method"><summary>Method and assumptions</summary><ul><li>OEE = Availability × Performance × Quality. Availability = run time ÷ planned time; Performance = output ÷ (run time × ideal rate); Quality = good units ÷ output.</li><li>Slow running and minor stops = run time minus the time needed, at ideal rate, to make what you made.</li><li>Valued at margin (you could sell more and the line is the bottleneck): one minute is worth (rate ÷ 60) × price × contribution margin.</li><li>Valued in hours (no extra volume to sell, or line off the bottleneck): one minute is worth the hourly line cost ÷ 60. Improving a line that is not the bottleneck does not raise plant output.</li><li>Quality losses add the material cost of scrapped units to the time lost making them.</li><li>The total is the theoretical ceiling of 100% OEE: no plant reaches it. Think in points gained instead (slider).</li><li>These figures remain estimates: they do not replace measurement. Minor stops, in particular, often escape manual logs.</li></ul></details>
+  </div>
+  <p class="print-only print-foot" id="printFoot"></p>
+  <div class="actions no-print">
+    <button type="button" class="btn btn-primary" id="btnPrint">Print or save as PDF</button>
+    <a class="btn btn-turq" id="btnMail" href="mailto:manuel@phi-lean.com">Get Manuel’s analysis</a>
+    <button type="button" class="btn btn-ghost" id="btnReset">Reset</button>
+  </div>
+</div>
+      <aside class="card side" aria-labelledby="side-title">
+  <div class="side-col">
+    <div class="side-head"><img src="../assets/img/factbird-symbol.png" alt="" width="256" height="287"><h3 id="side-title">What Factbird measures for you</h3></div>
+    <p>This calculator starts from your estimates. Factbird replaces each one with automatic measurement, line by line, shift by shift:</p>
+    <ul>
+      <li><strong>Breakdowns</strong>Every stop is detected automatically; the operator logs the reason, and the video of that moment can be replayed with Factbird VIEW.</li>
+      <li><strong>Changeovers</strong>The real duration of every changeover, by product and by crew: the basis for your SMED work.</li>
+      <li><strong>Minor stops and slow running</strong>The sensor counts every unit: stops lasting a few seconds become visible.</li>
+      <li><strong>Quality losses</strong>Digital in-line quality checks, matched with the batch’s output.</li>
+      <li><strong>Energy</strong>The line’s kWh via a clip-on current sensor, related to output.</li>
+    </ul>
+  </div>
+  <div class="side-col">
+    <img class="duo" src="../assets/img/factbird-duo-energy.jpg" alt="Factbird DUO with clip-on current sensor" width="1200" height="655" loading="lazy">
+    <p><strong>Installed within a shift, without touching the PLC.</strong> Built-in 4G: no need for your IT network.</p>
+    <a class="btn btn-turq" href="factbird.html">See every feature</a>
+  </div>
+</aside>
+    </div>
+  </div>
+</section>
+<section id="factbird-teaser">
+  <div class="wrap">
+    <div class="grid-2" style="align-items:center">
+      <div>
+        <div class="kicker">Step 2 · Measure</div>
+        <img src="../assets/img/factbird-logo.png" alt="Factbird" width="600" height="99" style="height:34px;width:auto;margin-bottom:18px">
+        <h2>Move from estimate to measurement, within a shift</h2>
+        <p class="lead">Factbird automatically captures what happens on your lines and turns it into decisions: real-time OEE, stop causes, digital routines, maintenance, skills and AI, in one platform.</p>
+        <ul class="ticks">
+          <li><strong>No IT project:</strong> a sensor, a 4G device, and the first data arrives the same day.</li>
+          <li><strong>No production stop:</strong> the device sits next to the machine; the PLC stays untouched.</li>
+          <li><strong>For the whole team:</strong> management, production, maintenance, quality and operators see the same numbers.</li>
+          <li><strong>Supported in France:</strong> Phi-Lean installs, configures, trains and turns the data into gains.</li>
+        </ul>
+        <div class="btn-row" style="margin-top:18px"><a class="btn btn-primary" href="factbird.html">Every feature</a></div>
+      </div>
+      <div>
+        <div class="grid-2">
+          <div class="stat turq"><span class="v">+9 pts</span><span class="l">average OEE gain</span></div>
+          <div class="stat blue"><span class="v">+19%</span><span class="l">average productivity gain</span></div>
+          <div class="stat sun"><span class="v">−6%</span><span class="l">average quality loss</span></div>
+          <div class="stat coral"><span class="v">4.5/5</span><span class="l">G2 rating (61 reviews)</span></div>
+        </div>
+        <p class="source">Averages published by Factbird over its customers’ first 90 days of use; G2 rating checked in December 2026. Results are not guaranteed: they depend on your starting point.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-alt" id="pilot">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Step 3 · Decide on your numbers</div><h2>The 6-week OEE pilot</h2>
+      <p class="lead">One line, six weeks, a decision based on your own data. Factbird measures; Phi-Lean drives the improvement with your teams and translates the results into euros.</p></div>
+    <ol class="steps">
+      <li><span class="wk">Week 0</span><strong>Scoping</strong><p>Written success criteria, chosen line (ideally the bottleneck), decision date set from the start.</p></li>
+      <li><span class="wk">Week 1</span><strong>Installation</strong><p>Factbird installed within a shift; stop codes defined with your operators.</p></li>
+      <li><span class="wk">Week 2</span><strong>Diagnosis</strong><p>Real OEE, minor stops, changeovers: the top three losses come to light.</p></li>
+      <li><span class="wk">Weeks 3 to 5</span><strong>Kaizen</strong><p>SMED, standard work (TWI), problem solving; a 10-minute daily review at the line.</p></li>
+      <li><span class="wk">Week 6</span><strong>Decision</strong><p>Results in euros presented to management: continue or stop, transparently.</p></li>
+    </ol>
+    <div class="grid-3" style="margin-top:28px">
+      <div class="tile"><span class="tag turq">What you get</span><ul class="ticks"><li>Your real, measured OEE by shift and by product</li><li>Your top three losses valued in euros</li><li>A first gain achieved with your team</li></ul></div>
+      <div class="tile"><span class="tag blue">What we need from you</span><ul class="ticks"><li>A decision-maker at kick-off and at the decision</li><li>A named line and its manager</li><li>A 230 V socket near the machine</li></ul></div>
+      <div class="tile"><span class="tag sun">Terms</span><p style="margin-top:12px">Pilot quoted to your scope. Email us your calculator results: we reply within two working days.</p><a class="btn btn-primary" href="#contact">Request a pilot</a></div>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="wrap bio">
+    <div>
+      <div class="kicker">Who supports you</div>
+      <h2>Manuel Gourmand, founder of Phi-Lean</h2>
+      <p class="lead">Former site director and supply chain director: fifteen years leading industrial sites and supply chains.</p>
+    </div>
+    <div>
+      <ul class="ticks">
+        <li><strong>Lean and flow:</strong> value stream mapping (VSM), SMED, problem solving, visual management.</li>
+        <li><strong>Euros first:</strong> every diagnosis relies on a financial map (BPFM) linking losses to the P&amp;L.</li>
+        <li><strong>Standard work:</strong> partner of the TWI Institute to deploy TWI on the shop floor.</li>
+        <li><strong>Factbird:</strong> authorised distributor for France, from installation to results.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <div class="kicker" style="color:#F4C77D">Contact</div>
+        <h2>Let’s talk about your line</h2>
+        <p>Send your results or call directly. A first 20-minute conversation, no commitment: we look together at whether a 6-week Factbird pilot makes sense for you.</p>
+        <div class="btn-row"><a class="btn btn-turq" href="mailto:manuel@phi-lean.com?subject=Factbird%20pilot%20-%20first%20conversation">Email Manuel</a><a class="btn btn-ghost" href="tel:+33762246551">Call</a></div>
+      </div>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:manuel@phi-lean.com">manuel@phi-lean.com</a></li>
+        <li><span>Phone (France)</span><a href="tel:+33762246551">+33 7 62 24 65 51</a></li>
+        <li><span>Phone (UK)</span><a href="tel:+447411053514">+44 7411 053514</a></li>
+        <li><span>Website</span><a href="https://www.phi-lean.com">www.phi-lean.com</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="../assets/img/phi-lean-logo.png" alt="Phi-Lean" width="605" height="285"></div>
+        <p>Operational excellence and Lean for manufacturers. Authorised Factbird® partner and distributor for France.</p>
+      </div>
+      <div>
+        <h4>On this site</h4>
+        <ul><li><a href="index.html#calculator">OEE loss calculator</a></li><li><a href="factbird.html">Factbird: every feature</a></li><li><a href="index.html#pilot">6-week pilot</a></li><li><a href="../index.html" hreflang="fr">Version française</a></li></ul>
+      </div>
+      <div>
+        <h4>Phi-Lean</h4>
+        <ul><li><a href="https://www.phi-lean.com">www.phi-lean.com</a></li><li><a href="mailto:manuel@phi-lean.com">manuel@phi-lean.com</a></li><li><a href="tel:+33762246551">+33 7 62 24 65 51</a></li><li><a href="tel:+447411053514">+44 7411 053514</a></li></ul>
+      </div>
+    </div>
+    <div class="legal" id="mentions">
+      <details>
+        <summary>Legal notice and privacy</summary>
+        <!-- TO COMPLETE BEFORE GOING LIVE: Phi-Lean legal form, registered address, registration number (see the guide, step 2). -->
+        <p><strong>Publisher:</strong> Phi-Lean, represented by Manuel Gourmand, founder. Contact: <a href="mailto:manuel@phi-lean.com">manuel@phi-lean.com</a>.</p>
+        <p><strong>Hosting:</strong> Vercel Inc. (vercel.com).</p>
+        <p><strong>Trademarks:</strong> Factbird® and the Factbird logo are trademarks of Factbird ApS (Denmark), used by Phi-Lean as an authorised partner and distributor. Product images © Factbird ApS. This site is published by Phi-Lean and is not Factbird’s official website (factbird.com).</p>
+        <p><strong>Personal data:</strong> the calculator runs entirely in your browser. Nothing you enter is sent or stored, and this site sets no cookies. If you email us, your message is used only to reply to you.</p>
+        <p><strong>Figures:</strong> calculator results are estimates based on your inputs. Average gains quoted for Factbird are published by Factbird ApS and are not a guarantee.</p>
+      </details>
+      <p>© 2026 Phi-Lean – The True Philosophie of Lean</p>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/calculator.js" defer></script>
+</body>
+</html>

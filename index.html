@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur de pertes TRS : combien vous coûte une minute d’arrêt ? | Phi-Lean × Factbird</title>
+<meta name="description" content="Calculateur gratuit : convertissez les pertes TRS d’une ligne en euros (coût d’une minute d’arrêt, valeur d’un point de TRS). Puis mesurez-les en réel avec Factbird, distribué en France par Phi-Lean.">
+<link rel="canonical" href="https://oee.phi-lean.com/">
+<link rel="alternate" hreflang="fr" href="https://oee.phi-lean.com/">
+<link rel="alternate" hreflang="en" href="https://oee.phi-lean.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://oee.phi-lean.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculateur de pertes TRS : combien vous coûte une minute d’arrêt ? | Phi-Lean × Factbird">
+<meta property="og:description" content="Calculateur gratuit : convertissez les pertes TRS d’une ligne en euros (coût d’une minute d’arrêt, valeur d’un point de TRS). Puis mesurez-les en réel avec Factbird, distribué en France par Phi-Lean.">
+<meta property="og:url" content="https://oee.phi-lean.com/">
+<meta property="og:image" content="https://oee.phi-lean.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#215F9A">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/phi-lean-logo.png" alt="Phi-Lean" width="605" height="285"><span class="brand-tag">Distributeur agréé Factbird® en France</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Navigation">
+      <a href="index.html#calculateur">Calculateur</a> <a href="factbird.html">Factbird</a> <a href="index.html#pilote">Pilote 6 semaines</a> <a href="#contact">Contact</a>
+      <div class="lang" role="group" aria-label="Langue / Language"><span>FR</span><a href="en/index.html" hreflang="en" lang="en" title="English version">EN</a></div>
+      <a class="btn btn-primary" href="index.html#pilote">Demander un pilote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">Calculateur de pertes TRS</div>
+      <div class="stripe" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h1>Combien vous coûte une minute d’arrêt ?</h1>
+      <p class="lead">En deux minutes, convertissez les chiffres d’une ligne de production en euros : coût d’une minute d’arrêt, valeur d’un point de TRS et gain atteignable. Gratuit, sans inscription : le calcul se fait dans votre navigateur.</p>
+      <div class="btn-row"><a class="btn btn-primary" href="#calculateur">Lancer le calcul</a><a class="btn btn-ghost" href="factbird.html">Découvrir Factbird</a></div>
+      <div class="badges"><span class="badge"><i></i>Aucune donnée collectée</span><span class="badge"><i></i>Méthode Lean, chiffrée en euros</span><span class="badge"><i></i>Rapport PDF en un clic</span></div>
+    </div>
+    <div class="hero-card">
+      <img src="assets/img/factbird-duo.jpg" alt="Boîtier Factbird DUO" width="1200" height="900" loading="eager">
+      <p class="caption">Factbird® DUO : le boîtier qui remplace vos estimations par une mesure automatique, installé sans arrêter la ligne.</p>
+    </div>
+  </div>
+</section>
+<section class="section-alt" id="calculateur">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Étape 1 · Estimez</div><h2>Calculez ce que vos pertes vous coûtent</h2>
+<p class="lead">Les valeurs proposées décrivent une ligne de conditionnement type. Remplacez-les par les vôtres : les résultats, juste en dessous, se mettent à jour à chaque saisie.</p></div>
+    <div class="calc-grid">
+      <form class="card calc-form" id="calc-form" novalidate aria-label="Calculateur TRS"><fieldset><legend><span class="step">1</span>Votre ligne et son temps d’ouverture</legend><div class="fields"><div class="field">
+  <label for="shifts">Postes par jour</label>
+  <div class="input-unit"><input id="shifts" name="shifts" type="number" inputmode="decimal" value="2" min="1" max="4" step="1" required><span class="unit">postes</span></div>
+  
+</div><div class="field">
+  <label for="shiftHours">Durée d’un poste</label>
+  <div class="input-unit"><input id="shiftHours" name="shiftHours" type="number" inputmode="decimal" value="8" min="1" max="24" step="any" required><span class="unit">h</span></div>
+  
+</div><div class="field">
+  <label for="days">Jours de production par an</label>
+  <div class="input-unit"><input id="days" name="days" type="number" inputmode="decimal" value="220" min="1" max="366" step="1" required><span class="unit">jours</span></div>
+  
+</div><div class="field">
+  <label for="plannedStops">Arrêts planifiés par poste</label>
+  <div class="input-unit"><input id="plannedStops" name="plannedStops" type="number" inputmode="decimal" value="40" min="0" step="any" required aria-describedby="plannedStops-help"><span class="unit">min</span></div>
+  <span class="help" id="plannedStops-help">Pauses, réunions, nettoyage prévu</span>
+</div></div></fieldset><fieldset><legend><span class="step">2</span>Ce qui se passe sur un poste type</legend><div class="fields"><div class="field">
+  <label for="breakdowns">Pannes et arrêts non planifiés</label>
+  <div class="input-unit"><input id="breakdowns" name="breakdowns" type="number" inputmode="decimal" value="35" min="0" step="any" required><span class="unit">min/poste</span></div>
+  
+</div><div class="field">
+  <label for="changeovers">Changements de série et réglages</label>
+  <div class="input-unit"><input id="changeovers" name="changeovers" type="number" inputmode="decimal" value="30" min="0" step="any" required><span class="unit">min/poste</span></div>
+  
+</div><div class="field">
+  <label for="rate">Cadence nominale</label>
+  <div class="input-unit"><input id="rate" name="rate" type="number" inputmode="decimal" value="1200" min="0" step="any" required aria-describedby="rate-help"><span class="unit">unités/h</span></div>
+  <span class="help" id="rate-help">Vitesse maximale prévue ou validée</span>
+</div><div class="field">
+  <label for="output">Production totale par poste</label>
+  <div class="input-unit"><input id="output" name="output" type="number" inputmode="decimal" value="5600" min="0" step="any" required aria-describedby="output-help"><span class="unit">unités</span></div>
+  <span class="help" id="output-help">Bonnes et mauvaises</span>
+</div><div class="field">
+  <label for="scrap">Rebuts et retouches</label>
+  <div class="input-unit"><input id="scrap" name="scrap" type="number" inputmode="decimal" value="2.5" min="0" max="99" step="any" required><span class="unit">%</span></div>
+  
+</div></div></fieldset><fieldset><legend><span class="step">3</span>Ce que vaut une unité</legend><div class="fields"><div class="field">
+  <label for="price">Prix de vente moyen</label>
+  <div class="input-unit"><input id="price" name="price" type="number" inputmode="decimal" value="2.40" min="0" step="any" required><span class="unit">€/unité</span></div>
+  
+</div><div class="field">
+  <label for="margin">Marge sur coûts variables</label>
+  <div class="input-unit"><input id="margin" name="margin" type="number" inputmode="decimal" value="30" min="0" max="100" step="any" required aria-describedby="margin-help"><span class="unit">%</span></div>
+  <span class="help" id="margin-help">Prix moins matières, énergie, coûts variables</span>
+</div><div class="field">
+  <label for="lineCost">Coût horaire de la ligne</label>
+  <div class="input-unit"><input id="lineCost" name="lineCost" type="number" inputmode="decimal" value="160" min="0" step="any" required aria-describedby="lineCost-help"><span class="unit">€/h</span></div>
+  <span class="help" id="lineCost-help">Équipe complète, charges comprises</span>
+</div><div class="field">
+  <label for="material">Coût matière d’une unité rebutée</label>
+  <div class="input-unit"><input id="material" name="material" type="number" inputmode="decimal" value="0.90" min="0" step="any" required><span class="unit">€/unité</span></div>
+  
+</div></div></fieldset><fieldset><legend><span class="step">4</span>Deux questions honnêtes</legend><div class="question" role="radiogroup" aria-labelledby="sellMore-q"><p id="sellMore-q">Pourriez-vous vendre davantage si la ligne produisait plus ?</p><div class="seg"><input type="radio" id="sellMore-yes" name="sellMore" value="yes" checked><label for="sellMore-yes">Oui</label><input type="radio" id="sellMore-no" name="sellMore" value="no"><label for="sellMore-no">Non</label></div></div><div class="question" role="radiogroup" aria-labelledby="bottleneck-q"><p id="bottleneck-q">Cette ligne est-elle votre goulot d’étranglement ?</p><div class="seg"><input type="radio" id="bottleneck-yes" name="bottleneck" value="yes" checked><label for="bottleneck-yes">Oui</label><input type="radio" id="bottleneck-no" name="bottleneck" value="no"><label for="bottleneck-no">Non</label><input type="radio" id="bottleneck-unsure" name="bottleneck" value="unsure"><label for="bottleneck-unsure">Je ne sais pas</label></div></div><div class="field full">
+  <label for="declared">Quel TRS pensez-vous avoir sur cette ligne ?</label>
+  <div class="input-unit"><input id="declared" name="declared" type="number" inputmode="decimal" value="" min="0" max="100" step="any" placeholder="facultatif"><span class="unit">%</span></div>
+  
+</div></fieldset><div class="form-summary" aria-hidden="true"><span><em>TRS calculé</em><strong id="sumOee">–</strong></span><span><em>Minute d’arrêt</em><strong id="sumMinute">–</strong></span><span><em>Point de TRS par an</em><strong id="sumPoint">–</strong></span><a class="btn btn-primary" href="#results">Voir le détail des résultats &#8595;</a></div></form>
+      <div class="card results" id="results" aria-live="polite">
+  <div class="print-only print-head"><img src="assets/img/phi-lean-logo.png" alt="Phi-Lean"><div><strong>Rapport TRS – Phi-Lean</strong><br><span id="printDate" class="small muted"></span></div></div>
+  <div class="res-title"><h3>Vos résultats</h3><span class="small muted">Estimation annuelle, à partir de vos saisies</span></div>
+  <div class="print-only" id="printInputs"></div>
+  <div id="messages"></div>
+  <div class="res-body">
+    <div class="kpis">
+      <div class="kpi blue"><span class="v" id="kpiOee">–</span><span class="l">TRS calculé</span></div>
+      <div class="kpi coral"><span class="v" id="kpiMinute">–</span><span class="l">Coût d’une minute d’arrêt</span></div>
+      <div class="kpi sun"><span class="v" id="kpiPoint">–</span><span class="l">Valeur d’un point de TRS, par an</span></div>
+      <div class="kpi turq"><span class="v" id="kpiGain">–</span><span class="l" id="kpiGainLabel">Gain annuel</span></div>
+    </div>
+    <div class="slider no-print-input">
+      <div class="slider-head"><label for="gain">Objectif d’amélioration</label><output id="gainOut" for="gain">+5</output></div>
+      <input type="range" id="gain" name="gain" form="calc-form" min="1" max="20" step="1" value="5">
+      <div class="help">Pour repère, Factbird publie un gain moyen de 9 points de TRS sur les 90 premiers jours chez ses clients.</div>
+    </div>
+    <div class="res-grid">
+    <div class="res-col">
+    <p class="note" id="modeNote"></p>
+    <p class="gap" id="gap" hidden></p>
+    <div class="block"><h4>Disponibilité × Performance × Qualité</h4>
+      <div class="apq">
+        <div class="apq-row"><span>Disponibilité</span><div class="apq-track"><div class="apq-fill" id="barA"></div></div><strong id="valA">–</strong></div>
+        <div class="apq-row"><span>Performance</span><div class="apq-track"><div class="apq-fill" id="barP"></div></div><strong id="valP">–</strong></div>
+        <div class="apq-row"><span>Qualité</span><div class="apq-track"><div class="apq-fill" id="barQ"></div></div><strong id="valQ">–</strong></div>
+      </div>
+    </div>
+    </div>
+    <div class="res-col"><div class="block first"><h4>Où partent vos heures</h4><svg class="chart" id="waterfall" role="img" aria-label="Cascade des pertes en heures par an : temps planifié, pertes par type, temps utile" viewBox="0 0 600 290"></svg></div></div>
+    <div class="res-col"><div class="block"><h4>Ce que coûte chaque perte, par an</h4><div id="lossBars"></div></div></div>
+    <div class="res-col"><div class="block"><h4>Lecture financière : où la perte touche votre compte de résultat</h4><table class="pnl"><tbody id="pnl"></tbody></table></div>
+    <div class="block"><h4>L’usine cachée</h4><p class="hidden-factory" id="hidden"></p></div></div>
+    </div>
+    <details class="method"><summary>Méthode et hypothèses</summary><ul><li>TRS = Disponibilité × Performance × Qualité. Disponibilité = temps de marche ÷ temps planifié ; Performance = production ÷ (temps de marche × cadence nominale) ; Qualité = bonnes unités ÷ production.</li><li>Ralentissements et micro-arrêts = temps de marche moins le temps nécessaire, à cadence nominale, pour produire ce que vous avez produit.</li><li>Valorisation par la marge (vous pourriez vendre plus et la ligne est le goulot) : une minute vaut (cadence ÷ 60) × prix × marge sur coûts variables.</li><li>Valorisation par les heures (pas de volume à vendre, ou ligne hors goulot) : une minute vaut le coût horaire de la ligne ÷ 60. Améliorer une ligne qui n’est pas le goulot n’augmente pas la production de l’usine.</li><li>La non-qualité ajoute le coût matière des unités rebutées au temps perdu à les produire.</li><li>Le total correspond au plafond théorique d’un TRS de 100 % : aucune usine ne l’atteint. Raisonnez plutôt en points gagnés (curseur).</li><li>Les chiffres restent des estimations : ils ne remplacent pas une mesure. Les micro-arrêts, en particulier, échappent souvent aux relevés manuels.</li></ul></details>
+  </div>
+  <p class="print-only print-foot" id="printFoot"></p>
+  <div class="actions no-print">
+    <button type="button" class="btn btn-primary" id="btnPrint">Imprimer ou enregistrer en PDF</button>
+    <a class="btn btn-turq" id="btnMail" href="mailto:manuel@phi-lean.com">Recevoir l’analyse de Manuel</a>
+    <button type="button" class="btn btn-ghost" id="btnReset">Réinitialiser</button>
+  </div>
+</div>
+      <aside class="card side" aria-labelledby="side-title">
+  <div class="side-col">
+    <div class="side-head"><img src="assets/img/factbird-symbol.png" alt="" width="256" height="287"><h3 id="side-title">Ce que Factbird mesure à votre place</h3></div>
+    <p>Ce calculateur part de vos estimations. Factbird remplace chacune d’elles par une mesure automatique, ligne par ligne, poste par poste :</p>
+    <ul>
+      <li><strong>Pannes</strong>Chaque arrêt est détecté automatiquement ; l’opérateur en saisit le motif, et la vidéo de l’instant peut être revue avec Factbird VIEW.</li>
+      <li><strong>Changements de série</strong>La durée réelle de chaque changement, par produit et par équipe : la base de votre chantier SMED.</li>
+      <li><strong>Micro-arrêts et ralentissements</strong>Le capteur compte chaque unité : les arrêts de quelques secondes deviennent visibles.</li>
+      <li><strong>Non-qualité</strong>Contrôles qualité numériques en ligne, rapprochés de la production du lot.</li>
+      <li><strong>Énergie</strong>Les kWh de la ligne avec une pince ampèremétrique, rapportés à la production.</li>
+    </ul>
+  </div>
+  <div class="side-col">
+    <img class="duo" src="assets/img/factbird-duo-energy.jpg" alt="Factbird DUO avec pince ampèremétrique" width="1200" height="655" loading="lazy">
+    <p><strong>Installé en un poste, sans toucher à l’automate.</strong> Connexion 4G intégrée : pas besoin de votre réseau informatique.</p>
+    <a class="btn btn-turq" href="factbird.html">Voir toutes les fonctionnalités</a>
+  </div>
+</aside>
+    </div>
+  </div>
+</section>
+<section id="factbird-teaser">
+  <div class="wrap">
+    <div class="grid-2" style="align-items:center">
+      <div>
+        <div class="kicker">Étape 2 · Mesurez</div>
+        <img src="assets/img/factbird-logo.png" alt="Factbird" width="600" height="99" style="height:34px;width:auto;margin-bottom:18px">
+        <h2>Passez de l’estimation à la mesure, en un poste</h2>
+        <p class="lead">Factbird capte automatiquement ce qui se passe sur vos lignes et le transforme en décisions : TRS en temps réel, causes d’arrêt, routines numériques, maintenance, compétences et IA, dans une seule plateforme.</p>
+        <ul class="ticks">
+          <li><strong>Sans projet informatique :</strong> un capteur, un boîtier 4G, et les premières données arrivent le jour même.</li>
+          <li><strong>Sans arrêter la production :</strong> le boîtier se pose à côté de la machine, l’automate reste intact.</li>
+          <li><strong>Pour toute l’équipe :</strong> direction, production, maintenance, qualité et opérateurs voient les mêmes chiffres.</li>
+          <li><strong>Accompagné en France :</strong> Phi-Lean installe, paramètre, forme et transforme les données en gains.</li>
+        </ul>
+        <div class="btn-row" style="margin-top:18px"><a class="btn btn-primary" href="factbird.html">Toutes les fonctionnalités</a></div>
+      </div>
+      <div>
+        <div class="grid-2">
+          <div class="stat turq"><span class="v">+9 pts</span><span class="l">de TRS en moyenne</span></div>
+          <div class="stat blue"><span class="v">+19 %</span><span class="l">de productivité en moyenne</span></div>
+          <div class="stat sun"><span class="v">−6 %</span><span class="l">de pertes qualité en moyenne</span></div>
+          <div class="stat coral"><span class="v">4,5/5</span><span class="l">note sur G2 (61 avis)</span></div>
+        </div>
+        <p class="source">Moyennes publiées par Factbird sur les 90 premiers jours d’utilisation chez ses clients ; note G2 consultée en décembre 2026. Résultats non garantis : ils dépendent de votre situation de départ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-alt" id="pilote">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Étape 3 · Décidez sur vos chiffres</div><h2>Le pilote TRS de 6 semaines</h2>
+      <p class="lead">Une ligne, six semaines, une décision fondée sur vos propres données. Factbird mesure ; Phi-Lean anime l’amélioration avec vos équipes et traduit les résultats en euros.</p></div>
+    <ol class="steps">
+      <li><span class="wk">Semaine 0</span><strong>Cadrage</strong><p>Critères de succès écrits, ligne choisie (idéalement le goulot), date de décision fixée dès le départ.</p></li>
+      <li><span class="wk">Semaine 1</span><strong>Installation</strong><p>Factbird posé en un poste ; codes d’arrêt définis en français avec vos opérateurs.</p></li>
+      <li><span class="wk">Semaine 2</span><strong>Diagnostic</strong><p>TRS réel, micro-arrêts, changements de série : les trois premières pertes apparaissent.</p></li>
+      <li><span class="wk">Semaines 3 à 5</span><strong>Kaizen</strong><p>SMED, standard de travail (TWI), résolution de problèmes ; point quotidien de 10 minutes à la ligne.</p></li>
+      <li><span class="wk">Semaine 6</span><strong>Décision</strong><p>Résultats en euros présentés à la direction : poursuite ou non, en toute transparence.</p></li>
+    </ol>
+    <div class="grid-3" style="margin-top:28px">
+      <div class="tile"><span class="tag turq">Ce que vous obtenez</span><ul class="ticks"><li>Votre TRS réel, mesuré, par poste et par produit</li><li>Vos trois premières pertes chiffrées en euros</li><li>Un premier gain obtenu avec votre équipe</li></ul></div>
+      <div class="tile"><span class="tag blue">Ce qu’il faut de votre côté</span><ul class="ticks"><li>Un décideur présent au lancement et à la décision</li><li>Une ligne nommée et son responsable</li><li>Une prise 230 V près de la machine</li></ul></div>
+      <div class="tile"><span class="tag sun">Conditions</span><p style="margin-top:12px">Pilote proposé sur devis selon votre périmètre. Écrivez-nous avec les résultats du calculateur : nous vous répondons sous 48 heures ouvrées.</p><a class="btn btn-primary" href="#contact">Demander un pilote</a></div>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="wrap bio">
+    <div>
+      <div class="kicker">Qui vous accompagne</div>
+      <h2>Manuel Gourmand, fondateur de Phi-Lean</h2>
+      <p class="lead">Ancien directeur de site et directeur supply chain : quinze ans à la tête de sites industriels et de chaînes logistiques.</p>
+    </div>
+    <div>
+      <ul class="ticks">
+        <li><strong>Lean et flux :</strong> cartographie de la chaîne de valeur (VSM), SMED, résolution de problèmes, management visuel.</li>
+        <li><strong>Euros avant tout :</strong> chaque diagnostic s’appuie sur une cartographie financière (BPFM) qui relie les pertes au compte de résultat.</li>
+        <li><strong>Standard de travail :</strong> partenaire du TWI Institute pour déployer TWI sur le terrain.</li>
+        <li><strong>Factbird :</strong> distributeur agréé pour la France, de l’installation au résultat.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <div class="kicker" style="color:#F4C77D">Contact</div>
+        <h2>Parlons de votre ligne</h2>
+        <p>Envoyez vos résultats ou appelez directement. Premier échange de 20 minutes, sans engagement : nous regardons ensemble si un pilote Factbird de 6 semaines a du sens pour vous.</p>
+        <div class="btn-row"><a class="btn btn-turq" href="mailto:manuel@phi-lean.com?subject=Pilote%20Factbird%20-%20premier%20%C3%A9change">Écrire à Manuel</a><a class="btn btn-ghost" href="tel:+33762246551">Appeler</a></div>
+      </div>
+      <ul class="contact-list">
+        <li><span>E-mail</span><a href="mailto:manuel@phi-lean.com">manuel@phi-lean.com</a></li>
+        <li><span>Téléphone</span><a href="tel:+33762246551">+33 7 62 24 65 51</a></li>
+        <li><span>Site</span><a href="https://www.phi-lean.com">www.phi-lean.com</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="assets/img/phi-lean-logo.png" alt="Phi-Lean" width="605" height="285"></div>
+        <p>Excellence opérationnelle et Lean pour l’industrie. Partenaire et distributeur agréé Factbird® pour la France.</p>
+      </div>
+      <div>
+        <h4>Sur ce site</h4>
+        <ul><li><a href="index.html#calculateur">Calculateur de pertes TRS</a></li><li><a href="factbird.html">Factbird : toutes les fonctionnalités</a></li><li><a href="index.html#pilote">Pilote de 6 semaines</a></li><li><a href="en/index.html" hreflang="en">English version</a></li></ul>
+      </div>
+      <div>
+        <h4>Phi-Lean</h4>
+        <ul><li><a href="https://www.phi-lean.com">www.phi-lean.com</a></li><li><a href="mailto:manuel@phi-lean.com">manuel@phi-lean.com</a></li><li><a href="tel:+33762246551">+33 7 62 24 65 51</a></li></ul>
+      </div>
+    </div>
+    <div class="legal" id="mentions">
+      <details>
+        <summary>Mentions légales et confidentialité</summary>
+        <!-- À COMPLÉTER AVANT MISE EN LIGNE : forme juridique de Phi-Lean, adresse du siège, numéro d'immatriculation (voir le guide, étape 2). -->
+        <p><strong>Éditeur :</strong> Phi-Lean, représentée par Manuel Gourmand, fondateur. Contact : <a href="mailto:manuel@phi-lean.com">manuel@phi-lean.com</a>.</p>
+        <p><strong>Hébergement :</strong> Vercel Inc. (vercel.com).</p>
+        <p><strong>Marques :</strong> Factbird® et le logo Factbird sont des marques de Factbird ApS (Danemark). Phi-Lean les utilise en qualité de partenaire et distributeur agréé. Visuels produits © Factbird ApS. Ce site est édité par Phi-Lean et n’est pas le site officiel de Factbird (factbird.com).</p>
+        <p><strong>Données personnelles :</strong> le calculateur fonctionne entièrement dans votre navigateur. Aucune donnée saisie n’est transmise ni conservée, et ce site ne dépose aucun cookie. Si vous nous écrivez, votre message sert uniquement à vous répondre.</p>
+        <p><strong>Chiffres :</strong> les résultats du calculateur sont des estimations fondées sur vos saisies. Les gains moyens cités pour Factbird sont publiés par Factbird ApS et ne constituent pas une garantie.</p>
+      </details>
+      <p>© 2026 Phi-Lean – The True Philosophie of Lean</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/calculator.js" defer></script>
+</body>
+</html>
